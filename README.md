@@ -1,10 +1,3 @@
-Claro. Como você está começando a construir sua presença no GitHub, vale a pena fazer um README de perfil que mostre sua identidade profissional (advocacia + tecnologia), sua curiosidade por programação e seus objetivos de aprendizado.
-
-Para criar o README de perfil, primeiro crie um repositório com exatamente o mesmo nome do seu usuário (`CascSP`). Dentro dele, adicione um arquivo `README.md` com o conteúdo abaixo.
-
-# README.md (pronto para copiar e colar)
-
-```markdown
 # Olá, eu sou o CascSP 👋
 
 <p align="center">
@@ -109,21 +102,3 @@ Atualmente estudando:
 ---
 
 > "Todo especialista já foi iniciante. Cada commit é um passo à frente." 🚀
-
-```
-
-### Versão mais impactante (minha recomendação)
-
-Como você é advogado e está entrando em tecnologia, um posicionamento interessante é assumir explicitamente o perfil **Law + Tech Builder**, algo que chama mais atenção de recrutadores e desenvolvedores:
-
-Título:
-
-```markdown
-# CascSP ⚖️💻
-
-Advogado | Estudante de Python | Entusiasta de IA e Automação
-
-Transformando curiosidade em projetos e conectando Direito, Tecnologia e Inteligência Artificial.
-```
-
-Esse posicionamento costuma gerar mais interesse do que apenas "estudante de programação", porque cria uma identidade única desde o início do perfil.
